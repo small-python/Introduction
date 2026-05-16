@@ -1,3 +1,3 @@
-console.log('My name is Yinusa Ahmed');
-console.log('I am 22 years old');
-console.log('My favorite programming language is Java.');
+console.log("Name: Ahmed");
+console.log("Age: 22");
+console.log("Favorite Programming Language: Java");
